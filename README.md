@@ -1,18 +1,17 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-11-28)
+## Today's Word (2026-11-29)
 
-**WOOZY** (Wordle #1988, edited by Tracy Bennett)
+**PEONY** (Wordle #1989, edited by Tracy Bennett)
 
 ```
-  adjective
-    • Queasy, dizzy, or disoriented
-      Example: "I got off the rollercoaster feeling a bit woozy."
-    • Intoxicated by drink or drugs
+  noun
+    • A flowering plant of the genus Paeonia with large fragrant flowers.
+    • A dark red colour.
 ```
 
-_Last updated automatically on 2026-11-28._
+_Last updated automatically on 2026-11-29._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
