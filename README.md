@@ -1,17 +1,26 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-11-29)
+## Today's Word (2026-11-30)
 
-**PEONY** (Wordle #1989, edited by Tracy Bennett)
+**WORTH** (Wordle #1990, edited by Tracy Bennett)
 
 ```
   noun
-    • A flowering plant of the genus Paeonia with large fragrant flowers.
-    • A dark red colour.
+    • Value.
+      Example: "I’ll have a dollar's worth of candy, please."
+    • Merit, excellence.
+      Example: "Our new director is a man whose worth is well acknowledged."
+    • Wealth, fortune, riches, property, possessions.
+  adjective
+    • Having a value of; proper to be exchanged for.
+      Example: "A painting worth thousands."
+    • Deserving of.
+      Example: "His friendship is not worth having."
+    • (except in Scots) Valuable, worth while.
 ```
 
-_Last updated automatically on 2026-11-29._
+_Last updated automatically on 2026-11-30._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
