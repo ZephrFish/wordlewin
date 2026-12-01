@@ -1,26 +1,31 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-11-30)
+## Today's Word (2026-12-01)
 
-**WORTH** (Wordle #1990, edited by Tracy Bennett)
+**SAUCE** (Wordle #1991, edited by Tracy Bennett)
 
 ```
   noun
-    • Value.
-      Example: "I’ll have a dollar's worth of candy, please."
-    • Merit, excellence.
-      Example: "Our new director is a man whose worth is well acknowledged."
-    • Wealth, fortune, riches, property, possessions.
-  adjective
-    • Having a value of; proper to be exchanged for.
-      Example: "A painting worth thousands."
-    • Deserving of.
-      Example: "His friendship is not worth having."
-    • (except in Scots) Valuable, worth while.
+    • A liquid (often thickened) condiment or accompaniment to food.
+      Example: "apple sauce; mint sauce"
+    • Tomato sauce (similar to US tomato ketchup), as in:
+      Example: "[meat] pie and [tomato] sauce"
+    • (usually “the”) Alcohol, booze.
+      Example: "Maybe you should lay off the sauce."
+  verb
+    • To add sauce to; to season.
+    • To cause to relish anything, as if with a sauce; to tickle or gratify, as the palate; to please; to stimulate.
+    • To make poignant; to give zest, flavour or interest to; to set off; to vary and render attractive.
+  noun
+    • The person, place or thing from which something (information, goods, etc.) comes or is acquired.
+      Example: "The accused refused to reveal the source of the illegal drugs she was selling."
+    • Spring; fountainhead; wellhead; any collection of water on or under the surface of the ground in which a stream originates.
+      Example: "The main sources of the Euphrates River are the Karasu and Murat Rivers."
+    • A reporter's informant.
 ```
 
-_Last updated automatically on 2026-11-30._
+_Last updated automatically on 2026-12-01._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
