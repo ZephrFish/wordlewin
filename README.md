@@ -1,16 +1,20 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-02)
+## Today's Word (2026-12-03)
 
-**DORKY** (Wordle #1992, edited by Tracy Bennett)
+**RADAR** (Wordle #1993, edited by Tracy Bennett)
 
 ```
-  adjective
-    • Like a dork.
+  noun
+    • A method of detecting distant objects and determining their position, velocity, or other characteristics by analysis of sent radio waves (usually microwaves) reflected from their surfaces
+    • A type of system using such method, differentiated by platform, configuration, frequency, power, and other technical attributes.
+    • An installation of such a system or of the transmitting and receiving apparatus.
+  verb
+    • To scan with radar, or as if with radar.
 ```
 
-_Last updated automatically on 2026-12-02._
+_Last updated automatically on 2026-12-03._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
