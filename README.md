@@ -1,20 +1,21 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-03)
+## Today's Word (2026-12-04)
 
-**RADAR** (Wordle #1993, edited by Tracy Bennett)
+**FIGHT** (Wordle #1994, edited by Tracy Bennett)
 
 ```
-  noun
-    • A method of detecting distant objects and determining their position, velocity, or other characteristics by analysis of sent radio waves (usually microwaves) reflected from their surfaces
-    • A type of system using such method, differentiated by platform, configuration, frequency, power, and other technical attributes.
-    • An installation of such a system or of the transmitting and receiving apparatus.
   verb
-    • To scan with radar, or as if with radar.
+    • To contend in physical conflict, either singly or in war, battle etc.
+      Example: "A wounded animal will fight like a maniac, relentless, savage and murderous."
+    • To contend in physical conflict with each other, either singly or in war, battle etc.
+      Example: "The two boxers have been fighting for more than half an hour."
+    • To strive for something; to campaign or contend for success.
+      Example: "He fought for the Democrats in the last election."
 ```
 
-_Last updated automatically on 2026-12-03._
+_Last updated automatically on 2026-12-04._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
