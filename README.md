@@ -1,21 +1,16 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-04)
+## Today's Word (2026-12-05)
 
-**FIGHT** (Wordle #1994, edited by Tracy Bennett)
+**CRESS** (Wordle #1995, edited by Tracy Bennett)
 
 ```
-  verb
-    • To contend in physical conflict, either singly or in war, battle etc.
-      Example: "A wounded animal will fight like a maniac, relentless, savage and murderous."
-    • To contend in physical conflict with each other, either singly or in war, battle etc.
-      Example: "The two boxers have been fighting for more than half an hour."
-    • To strive for something; to campaign or contend for success.
-      Example: "He fought for the Democrats in the last election."
+  noun
+    • (plants) A plant of various species, chiefly cruciferous. The leaves have a moderately pungent taste, and are used as a salad and antiscorbutic.
 ```
 
-_Last updated automatically on 2026-12-04._
+_Last updated automatically on 2026-12-05._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
