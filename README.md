@@ -1,16 +1,24 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-05)
+## Today's Word (2026-12-06)
 
-**CRESS** (Wordle #1995, edited by Tracy Bennett)
+**RALLY** (Wordle #1996, edited by Tracy Bennett)
 
 ```
   noun
-    • (plants) A plant of various species, chiefly cruciferous. The leaves have a moderately pungent taste, and are used as a salad and antiscorbutic.
+    • A public gathering or mass meeting that is not mainly a protest and is organized to inspire enthusiasm for a cause.
+      Example: "a campaign rally"
+    • A protest or demonstration for or against something, but often with speeches and often without marching, especially in North America.
+      Example: "a political rally"
+    • A sequence of strokes between serving and scoring a point.
+  verb
+    • To collect, and reduce to order, as troops dispersed or thrown into confusion; to gather again; to reunite.
+    • To come into orderly arrangement; to renew order, or united effort, as troops scattered or put to flight; to assemble; to unite.
+    • To collect one's vital powers or forces; to regain health or consciousness; to recuperate.
 ```
 
-_Last updated automatically on 2026-12-05._
+_Last updated automatically on 2026-12-06._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
