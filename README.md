@@ -1,16 +1,20 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-07)
+## Today's Word (2026-12-08)
 
-**DIODE** (Wordle #1997, edited by Tracy Bennett)
+**SMOKY** (Wordle #1998, edited by Tracy Bennett)
 
 ```
-  noun
-    • An electronic device that allows current to flow in one direction only; used chiefly as a rectifier.
+  adjective
+    • Filled with smoke.
+      Example: "a smoky cabin"
+    • Giving off smoke.
+      Example: "a smoky oil lamp"
+    • Of a colour or colour pattern similar to that of smoke.
 ```
 
-_Last updated automatically on 2026-12-07._
+_Last updated automatically on 2026-12-08._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
