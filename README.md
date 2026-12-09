@@ -1,20 +1,35 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-08)
+## Today's Word (2026-12-09)
 
-**SMOKY** (Wordle #1998, edited by Tracy Bennett)
+**QUIET** (Wordle #1999, edited by Tracy Bennett)
 
 ```
+  noun
+    • The absence of sound; quietness.
+      Example: "There was a strange quiet in the normally very lively plaza."
+    • The absence of movement; stillness, tranquility
+  verb
+    • To become quiet, silent, still, tranquil, calm.
+      Example: "When you quiet, we can start talking."
+      Synonyms: quiet down, quieten
+    • To cause someone to become quiet.
+      Example: "Can you quiet your child? He's making lots of noise."
+      Synonyms: quiet down, quieten
   adjective
-    • Filled with smoke.
-      Example: "a smoky cabin"
-    • Giving off smoke.
-      Example: "a smoky oil lamp"
-    • Of a colour or colour pattern similar to that of smoke.
+    • With little or no sound; free of disturbing noise.
+      Example: "I can't hear the music; it is too quiet."
+    • Having little motion or activity; calm.
+      Example: "a quiet night at home"
+    • Not busy, of low quantity.
+      Example: "Business was quiet for the season."
+  interjection
+    • Be quiet.
+      Example: "Quiet! The children are sleeping."
 ```
 
-_Last updated automatically on 2026-12-08._
+_Last updated automatically on 2026-12-09._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
