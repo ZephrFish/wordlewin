@@ -1,19 +1,22 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-10)
+## Today's Word (2026-12-11)
 
-**SAPPY** (Wordle #2000, edited by Tracy Bennett)
+**ZILCH** (Wordle #2001, edited by Tracy Bennett)
 
 ```
+  noun
+    • A nobody: a person who is worthless in importance or character.
+    • Nothing, zero.
+      Example: "Her search for decent home-made winter clothes came up with zilch, so she had to get imported stuff."
+  verb
+    • To cause to score nothing, to thoroughly defeat.
   adjective
-    • Excessively sweet, emotional, nostalgic; cheesy; mushy. (British equivalent: soppy)
-      Example: "It was a sappy love song, but it reminded them of their first dance."
-    • Having (a particularly large amount of) sap.
-    • Juicy.
+    • No, zero, non-existent.
 ```
 
-_Last updated automatically on 2026-12-10._
+_Last updated automatically on 2026-12-11._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
