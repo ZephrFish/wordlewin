@@ -1,22 +1,16 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-11)
+## Today's Word (2026-12-12)
 
-**ZILCH** (Wordle #2001, edited by Tracy Bennett)
+**AGAVE** (Wordle #2002, edited by Tracy Bennett)
 
 ```
   noun
-    • A nobody: a person who is worthless in importance or character.
-    • Nothing, zero.
-      Example: "Her search for decent home-made winter clothes came up with zilch, so she had to get imported stuff."
-  verb
-    • To cause to score nothing, to thoroughly defeat.
-  adjective
-    • No, zero, non-existent.
+    • A plant of the genus Agave, which includes the maguey or century plant (Agave americana), which produces a gigantic flower stem at maturity.
 ```
 
-_Last updated automatically on 2026-12-11._
+_Last updated automatically on 2026-12-12._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
