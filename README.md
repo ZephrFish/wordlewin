@@ -1,16 +1,19 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-12)
+## Today's Word (2026-12-13)
 
-**AGAVE** (Wordle #2002, edited by Tracy Bennett)
+**REMAP** (Wordle #2003, edited by Tracy Bennett)
 
 ```
-  noun
-    • A plant of the genus Agave, which includes the maguey or century plant (Agave americana), which produces a gigantic flower stem at maturity.
+  verb
+    • To assign differently; to relabel or repurpose.
+      Example: "He remapped the variable in the code to hold the value directly, instead of a pointer to the value."
+    • To map again.
+      Example: "Because the topography and development of the land changed so much in the floods, the region had to be remapped."
 ```
 
-_Last updated automatically on 2026-12-12._
+_Last updated automatically on 2026-12-13._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
