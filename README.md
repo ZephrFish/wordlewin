@@ -1,19 +1,21 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-13)
+## Today's Word (2026-12-14)
 
-**REMAP** (Wordle #2003, edited by Tracy Bennett)
+**VISTA** (Wordle #2004, edited by Tracy Bennett)
 
 ```
+  noun
+    • A distant view or prospect, especially one seen through some opening, avenue or passage.
+    • A site offering such a view.
+    • A vision; a view presented to the mind in prospect or in retrospect by the imagination.
+      Example: "a vista of pleasure to come"
   verb
-    • To assign differently; to relabel or repurpose.
-      Example: "He remapped the variable in the code to hold the value directly, instead of a pointer to the value."
-    • To map again.
-      Example: "Because the topography and development of the land changed so much in the floods, the region had to be remapped."
+    • To make a vista or landscape of.
 ```
 
-_Last updated automatically on 2026-12-13._
+_Last updated automatically on 2026-12-14._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
