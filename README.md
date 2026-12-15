@@ -1,21 +1,18 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-14)
+## Today's Word (2026-12-15)
 
-**VISTA** (Wordle #2004, edited by Tracy Bennett)
+**AFIRE** (Wordle #2005, edited by Tracy Bennett)
 
 ```
-  noun
-    • A distant view or prospect, especially one seen through some opening, avenue or passage.
-    • A site offering such a view.
-    • A vision; a view presented to the mind in prospect or in retrospect by the imagination.
-      Example: "a vista of pleasure to come"
-  verb
-    • To make a vista or landscape of.
+  adjective
+    • On fire (often metaphorically).
+  adverb
+    • On fire (often metaphorically).
 ```
 
-_Last updated automatically on 2026-12-14._
+_Last updated automatically on 2026-12-15._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
