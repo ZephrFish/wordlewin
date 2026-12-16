@@ -1,18 +1,20 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-15)
+## Today's Word (2026-12-16)
 
-**AFIRE** (Wordle #2005, edited by Tracy Bennett)
+**LAYUP** (Wordle #2006, edited by Tracy Bennett)
 
 ```
-  adjective
-    • On fire (often metaphorically).
-  adverb
-    • On fire (often metaphorically).
+  noun
+    • A close-range shot in which the shooter banks the ball off the backboard from a few feet away.
+    • A relatively easy task.
+      Example: "Meeting the numbers will be a layup, if not a slam dunk."
+    • The state of being laid up.
+      Example: "The ship endured an interminable layup in the harbor lasting nearly a month."
 ```
 
-_Last updated automatically on 2026-12-15._
+_Last updated automatically on 2026-12-16._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
