@@ -1,20 +1,21 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-16)
+## Today's Word (2026-12-17)
 
-**LAYUP** (Wordle #2006, edited by Tracy Bennett)
+**VROOM** (Wordle #2007, edited by Tracy Bennett)
 
 ```
   noun
-    • A close-range shot in which the shooter banks the ball off the backboard from a few feet away.
-    • A relatively easy task.
-      Example: "Meeting the numbers will be a layup, if not a slam dunk."
-    • The state of being laid up.
-      Example: "The ship endured an interminable layup in the harbor lasting nearly a month."
+    • The sound of an engine revving up.
+  verb
+    • To move with great speed; to zoom.
+  interjection
+    • The sound of an engine revving up.
+      Example: "I never saw my uncle’s Ferrari, but I could always hear it going vroom as it flew past by my house."
 ```
 
-_Last updated automatically on 2026-12-16._
+_Last updated automatically on 2026-12-17._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
