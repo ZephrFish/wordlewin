@@ -1,21 +1,27 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-18)
+## Today's Word (2026-12-19)
 
-**TREAD** (Wordle #2008, edited by Tracy Bennett)
+**STUCK** (Wordle #2009, edited by Tracy Bennett)
 
 ```
   verb
-    • To step or walk (on or over something); to trample.
-      Example: "Don't tread on the lawn."
-    • To step or walk upon.
-      Example: "Actors tread the boards."
-    • To beat or press with the feet.
-      Example: "to tread a path; to tread land when too light; a well-trodden path"
+    • To become or remain attached; to adhere.
+      Example: "The tape will not stick if it melts."
+    • To jam; to stop moving.
+      Example: "The lever sticks if you push it too far up."
+    • To tolerate, to endure, to stick with.
+  adjective
+    • Unable to move.
+      Example: "Can you shift this gate? I think it’s stuck."
+    • Unable to progress with a task.
+      Example: "I’m totally stuck on this question in the test."
+    • No longer functioning, frozen up, frozen.
+      Example: "There are several ways to close a stuck program."
 ```
 
-_Last updated automatically on 2026-12-18._
+_Last updated automatically on 2026-12-19._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
