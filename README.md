@@ -1,18 +1,21 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-20)
+## Today's Word (2026-12-21)
 
-**NEXUS** (Wordle #2010, edited by Tracy Bennett)
+**FLUSH** (Wordle #2011, edited by Tracy Bennett)
 
 ```
   noun
-    • A form of connection.
-    • A connected group.
-    • The centre of something.
+    • A group of birds that have suddenly started up from undergrowth, trees etc.
+  verb
+    • To cause to take flight from concealment.
+      Example: "The hunters flushed the tiger from the canebrake."
+    • To take suddenly to flight, especially from cover.
+      Example: "A covey of quail flushed from the undergrowth."
 ```
 
-_Last updated automatically on 2026-12-20._
+_Last updated automatically on 2026-12-21._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
