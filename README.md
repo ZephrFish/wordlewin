@@ -1,21 +1,20 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-21)
+## Today's Word (2026-12-22)
 
-**FLUSH** (Wordle #2011, edited by Tracy Bennett)
+**DOZEN** (Wordle #2012, edited by Tracy Bennett)
 
 ```
   noun
-    • A group of birds that have suddenly started up from undergrowth, trees etc.
-  verb
-    • To cause to take flight from concealment.
-      Example: "The hunters flushed the tiger from the canebrake."
-    • To take suddenly to flight, especially from cover.
-      Example: "A covey of quail flushed from the undergrowth."
+    • A set of twelve.
+      Example: "Can I have a dozen eggs, please?"
+    • (as plural only, always followed by of) A large, unspecified number of, comfortably estimated in small multiples of twelve, thus generally implied to be significantly more than ten or twelve, but less than perhaps one or two hundred; many.
+      Example: "There must have been dozens of examples just on the first page."
+    • An old English measure of ore containing 12 hundredweight.
 ```
 
-_Last updated automatically on 2026-12-21._
+_Last updated automatically on 2026-12-22._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
