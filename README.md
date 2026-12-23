@@ -1,20 +1,19 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-22)
+## Today's Word (2026-12-23)
 
-**DOZEN** (Wordle #2012, edited by Tracy Bennett)
+**HEDGE** (Wordle #2013, edited by Tracy Bennett)
 
 ```
   noun
-    • A set of twelve.
-      Example: "Can I have a dozen eggs, please?"
-    • (as plural only, always followed by of) A large, unspecified number of, comfortably estimated in small multiples of twelve, thus generally implied to be significantly more than ten or twelve, but less than perhaps one or two hundred; many.
-      Example: "There must have been dozens of examples just on the first page."
-    • An old English measure of ore containing 12 hundredweight.
+    • A thicket of bushes or other shrubbery, especially one planted as a fence between two portions of land, or to separate the parts of a garden.
+      Example: "He trims the hedge once a week."
+    • A barrier (often consisting of a line of persons or objects) to protect someone or something from harm.
+    • A mound of earth, stone- or turf-faced, often topped with bushes, used as a fence between any two portions of land.
 ```
 
-_Last updated automatically on 2026-12-22._
+_Last updated automatically on 2026-12-23._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
