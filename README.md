@@ -1,24 +1,25 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-24)
+## Today's Word (2026-12-25)
 
-**ABODE** (Wordle #2014, edited by Tracy Bennett)
+**SWIFT** (Wordle #2015, edited by Tracy Bennett)
 
 ```
-  verb
-    • To endure without yielding; to withstand; await defiantly; to encounter; to persevere.
-      Example: "The old oak tree abides the wind endlessly."
-    • To bear patiently; to tolerate; to put up with; stand.
-    • To pay for; to stand the consequences of; to answer for; to suffer for; to atone for.
   noun
-    • Act of waiting; delay.
-    • Stay or continuance in a place; sojourn.
-    • A residence, dwelling or habitation.
-      Example: "of no fixed abode"
+    • A small plain-colored bird of the family Apodidae that resembles a swallow and is noted for its rapid flight.
+      Synonyms: needletail, spinetail, swiftlet
+    • Any of certain lizards of the genus Sceloporus.
+      Synonyms: fence lizard
+    • A moth of the family Hepialidae, swift moth, ghost moth.
+  adjective
+    • Fast; quick; rapid.
+    • Capable of moving at high speeds.
+  adverb
+    • Swiftly.
 ```
 
-_Last updated automatically on 2026-12-24._
+_Last updated automatically on 2026-12-25._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
