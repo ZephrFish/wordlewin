@@ -1,25 +1,22 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-25)
+## Today's Word (2026-12-26)
 
-**SWIFT** (Wordle #2015, edited by Tracy Bennett)
+**REACT** (Wordle #2016, edited by Tracy Bennett)
 
 ```
   noun
-    • A small plain-colored bird of the family Apodidae that resembles a swallow and is noted for its rapid flight.
-      Synonyms: needletail, spinetail, swiftlet
-    • Any of certain lizards of the genus Sceloporus.
-      Synonyms: fence lizard
-    • A moth of the family Hepialidae, swift moth, ghost moth.
-  adjective
-    • Fast; quick; rapid.
-    • Capable of moving at high speeds.
-  adverb
-    • Swiftly.
+    • An emoji used to express a reaction to a post on social media.
+      Example: "Sad reacts only"
+  verb
+    • To act or perform a second time; to do over again; to reenact.
+    • To return an impulse or impression; to resist the action of another body by an opposite force
+      Example: "Every body reacts on the body that impels it from its natural state."
+    • To act upon each other; to exercise a reciprocal or a reverse effect, as two or more chemical agents; to act in opposition.
 ```
 
-_Last updated automatically on 2026-12-25._
+_Last updated automatically on 2026-12-26._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
