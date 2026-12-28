@@ -1,19 +1,24 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-27)
+## Today's Word (2026-12-28)
 
-**GUILT** (Wordle #2017, edited by Tracy Bennett)
+**SLEET** (Wordle #2018, edited by Tracy Bennett)
 
 ```
   noun
-    • Responsibility for wrongdoing.
-    • The state of having been found guilty or admitted guilt in legal proceedings.
-    • The regret of having done wrong.
-      Synonyms: remorse
+    • Pellets of ice made of mostly frozen raindrops or refrozen melted snowflakes.
+      Synonyms: ice pellets
+    • A mixture of rain and snow.
+      Synonyms: slush
+    • A smooth coating of ice formed on ground or other objects by freezing rain.
+      Synonyms: black ice, glaze
+  verb
+    • (of the weather) To be in a state in which sleet is falling.
+      Example: "I won't bother going out until it's stopped sleeting."
 ```
 
-_Last updated automatically on 2026-12-27._
+_Last updated automatically on 2026-12-28._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
