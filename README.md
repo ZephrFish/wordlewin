@@ -1,24 +1,20 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-28)
+## Today's Word (2026-12-29)
 
-**SLEET** (Wordle #2018, edited by Tracy Bennett)
+**IMPLY** (Wordle #2019, edited by Tracy Bennett)
 
 ```
-  noun
-    • Pellets of ice made of mostly frozen raindrops or refrozen melted snowflakes.
-      Synonyms: ice pellets
-    • A mixture of rain and snow.
-      Synonyms: slush
-    • A smooth coating of ice formed on ground or other objects by freezing rain.
-      Synonyms: black ice, glaze
   verb
-    • (of the weather) To be in a state in which sleet is falling.
-      Example: "I won't bother going out until it's stopped sleeting."
+    • (of a proposition) to have as a necessary consequence
+      Example: "The proposition that "all dogs are mammals" implies that my dog is a mammal"
+    • (of a person) to suggest by logical inference
+      Example: "When I state that your dog is brown, I am not implying that all dogs are brown"
+    • (of a person or proposition) to hint; to insinuate; to suggest tacitly and avoid a direct statement
 ```
 
-_Last updated automatically on 2026-12-28._
+_Last updated automatically on 2026-12-29._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
