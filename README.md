@@ -1,20 +1,18 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-29)
+## Today's Word (2026-12-30)
 
-**IMPLY** (Wordle #2019, edited by Tracy Bennett)
+**TIMID** (Wordle #2020, edited by Tracy Bennett)
 
 ```
-  verb
-    • (of a proposition) to have as a necessary consequence
-      Example: "The proposition that "all dogs are mammals" implies that my dog is a mammal"
-    • (of a person) to suggest by logical inference
-      Example: "When I state that your dog is brown, I am not implying that all dogs are brown"
-    • (of a person or proposition) to hint; to insinuate; to suggest tacitly and avoid a direct statement
+  adjective
+    • Lacking in courage or confidence.
+      Example: "John's a very timid person. I'll doubt he'll be brave enough to face his brother."
+      Synonyms: fearful, shy, timorous
 ```
 
-_Last updated automatically on 2026-12-29._
+_Last updated automatically on 2026-12-30._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
