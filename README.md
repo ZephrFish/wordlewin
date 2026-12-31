@@ -1,18 +1,21 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2026-12-30)
+## Today's Word (2026-12-31)
 
-**TIMID** (Wordle #2020, edited by Tracy Bennett)
+**SHINY** (Wordle #2021, edited by Tracy Bennett)
 
 ```
+  noun
+    • Anything shiny; a trinket.
+    • Contraction of disparaging term "shiny arses", originating during World War Two, to describe a desk worker.https//books.google.co.uk/books?id=mAdUqLrKw4YC&pg=PA1717
   adjective
-    • Lacking in courage or confidence.
-      Example: "John's a very timid person. I'll doubt he'll be brave enough to face his brother."
-      Synonyms: fearful, shy, timorous
+    • Reflecting light.
+    • Emitting light.
+    • Excellent; remarkable.
 ```
 
-_Last updated automatically on 2026-12-30._
+_Last updated automatically on 2026-12-31._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
