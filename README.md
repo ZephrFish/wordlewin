@@ -1,22 +1,18 @@
 # wordlewin
 
 <!-- WORDLE:START -->
-## Today's Word (2027-01-01)
+## Today's Word (2027-01-02)
 
-**LYRIC** (Wordle #2022, edited by Tracy Bennett)
+**CORPS** (Wordle #2023, edited by Tracy Bennett)
 
 ```
   noun
-    • A lyric poem.
-    • (also in plural) The words of a song or other vocal music. The singular form often refers to a part of the words, whereas the plural form can refer to all of the words.
-      Example: "The lyric in line 3 doesn't rhyme."
-  adjective
-    • Of, or relating to a type of poetry (such as a sonnet or ode) that expresses subjective thoughts and feelings, often in a songlike style
-    • Of or relating to a writer of such poetry
-    • Lyrical
+    • (military) A battlefield formation composed of two or more divisions.
+    • An organized group of people united by a common purpose.
+      Example: "diplomatic corps"
 ```
 
-_Last updated automatically on 2027-01-01._
+_Last updated automatically on 2027-01-02._
 <!-- WORDLE:END -->
 
 Got bored so slapped together some python for [Wordle](https://www.nytimes.com/games/wordle/index.html) solver. It'll also pull a definition of the word of the day too along with synonyms.
